@@ -1,0 +1,229 @@
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.app-shell {
+  position: relative;
+  width: 390px;
+  min-height: 800px;
+  border-radius: 24px;
+  overflow: hidden;
+  background-color: var(--color-cinza-100);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M20 26c-2.5-3.5-8-3-8 1.5 0 4 8 9 8 9s8-5 8-9c0-4.5-5.5-5-8-1.5z' fill='%23ffdad8' fill-opacity='0.55'/%3E%3Cpath d='M60 66c-2.5-3.5-8-3-8 1.5 0 4 8 9 8 9s8-5 8-9c0-4.5-5.5-5-8-1.5z' fill='%23ffdad8' fill-opacity='0.55'/%3E%3C/svg%3E");
+  background-size: 80px 80px;
+  box-shadow: 0 12px 32px rgba(92, 64, 60, 0.15);
+}
+
+.tela {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 800px;
+  padding: 24px 16px 32px;
+}
+
+.toggle, .opcao, .slot-foto, .remover-chip { cursor: pointer; }
+
+/* Cabeçalho */
+.topo { display: flex; align-items: center; gap: 12px; }
+.topo-logo { justify-content: space-between; }
+.logo { width: 64px; }
+.icone { width: 20px; height: 20px; flex-shrink: 0; }
+.flutua-direita { float: right; }
+
+/* Cards e Títulos */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--raio-card);
+  background-color: var(--color-branco-000);
+  box-shadow: var(--sombra-card);
+}
+
+.pergunta .titulo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--fonte-titulo);
+  font-size: 21px;
+  font-weight: 600;
+}
+
+/* Campos de Formulário */
+.campo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background-color: var(--color-cinza-200);
+  color: var(--color-cinza-texto);
+}
+.campo:focus-within { outline: 2px solid var(--color-vermelhinho-400); }
+.campo img { width: 20px; height: 20px; }
+
+.campo-rotulo {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-pretinho-700);
+}
+
+.entrada {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font: inherit;
+  color: var(--color-preto-800);
+}
+
+.data-campos { display: flex; gap: 12px; }
+.data-campos .campo {
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-height: 60px;
+}
+.data-campos .entrada {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Opções e Toggles */
+.opcoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.opcao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  border-radius: 12px;
+  background-color: var(--color-cinza-200);
+  font-size: 14px;
+  font-weight: 700;
+}
+.opcao.ativa {
+  background-color: var(--color-vermelho-300);
+  color: var(--color-sangue-600);
+}
+.opcao img { width: 16px; height: 16px; }
+
+.opcional { font-size: 12px; color: var(--color-cinza-texto); }
+.obrigatorio { font-size: 11px; font-weight: 700; color: var(--color-sangue-600); }
+
+.linha-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.linha-toggle .texto { flex: 1; }
+
+.toggle {
+  position: relative;
+  flex-shrink: 0;
+  width: 52px;
+  height: 30px;
+  border-radius: var(--raio-pill);
+  background-color: var(--color-cinza-off);
+}
+.toggle .bolinha {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--color-branco-000);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+.toggle.ligado { background-color: var(--color-vermelhinho-400); }
+.toggle.ligado .bolinha { left: 25px; }
+
+/* Chips de Interesses */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--raio-pill);
+  font-size: 13px;
+  font-weight: 600;
+}
+.chip-rosa {
+  background-color: var(--color-vermelho-300);
+  color: var(--color-sangue-600);
+}
+
+/* Upload de Foto */
+.slot-foto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 300px;
+  border-radius: var(--raio-card);
+  background-color: var(--color-cinza-200);
+  font-size: 12px;
+  font-weight: 700;
+}
+.slot-foto .mais {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--color-vermelhinho-400);
+}
+.slot-foto .mais img { width: 24px; height: 24px; }
+
+/* Botão e Rodapé */
+.botao-principal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 52px;
+  border-radius: var(--raio-pill);
+  background-color: var(--color-vermelhinho-400);
+  color: var(--color-branco-000);
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(229, 56, 59, 0.3);
+}
+.botao-principal img { width: 20px; height: 20px; }
+
+.rodape-texto {
+  padding: 8px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-pretinho-700);
+}
+.link-vermelho {
+  color: var(--color-sangue-600);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (max-width: 420px) {
+  main { padding: 0; }
+  .app-shell { width: 100%; border-radius: 0; }
+}

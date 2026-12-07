@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SeNamora — Cadastro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/assets/styles/global.css"/>
+  <link rel="stylesheet" href="src/assets/styles/style.css"/>
+</head>
+
+<body>
+  <main>
+    <div class="app-shell">
+
+      <section class="tela tela-ativa" id="tela-cadastro">
+        <header class="topo topo-logo">
+          <img class="logo" src="assets/images/logo_senamora.svg" alt="SeNamora" />
+        </header>
+
+        <div class="card pergunta">
+          <h3 class="titulo">Como podemos te chamar?</h3>
+          <p class="pequeno cinza">Esse será o nome exibido no seu perfil.</p>
+          <span class="campo"><input class="entrada" id="cadastro-nome" type="text" value="Jason Duval" placeholder="Seu nome" /></span>
+        </div>
+
+        <div class="card pergunta">
+          <h3 class="titulo">Quando você nasceu?</h3>
+          <p class="pequeno cinza">Conexões autênticas celebram todas as fases da vida.</p>
+          <div class="data-campos">
+            <div class="campo"><span class="campo-rotulo">Dia</span><input class="entrada" type="text" value="06" maxlength="2" inputmode="numeric" /></div>
+            <div class="campo"><span class="campo-rotulo">Mês</span><input class="entrada" type="text" value="07" maxlength="2" inputmode="numeric" /></div>
+            <div class="campo"><span class="campo-rotulo">Ano</span><input class="entrada" id="cadastro-ano" type="text" value="2000" maxlength="4" inputmode="numeric" /></div>
+          </div>
+        </div>
+
+        <div class="card pergunta">
+          <h3 class="titulo">Qual é o seu gênero?</h3>
+          <p class="pequeno cinza">Como você se identifica.</p>
+          <div class="opcoes">
+            <div class="opcao ativa"><img src="assets/images/homem.svg" alt="" /><span>Homem</span></div>
+            <div class="opcao"><img src="assets/images/mulher.svg" alt="" /><span>Mulher</span></div>
+            <div class="opcao"><img src="assets/images/nao-binario.svg" alt="" /><span>Não-binário</span></div>
+            <div class="opcao"><img src="assets/images/outro.svg" alt="" /><span>Outro</span></div>
+          </div>
+          <span class="campo-rotulo">Especifique seu gênero <span class="opcional flutua-direita">Opcional</span></span>
+          <div class="campo"><input class="entrada" type="text" placeholder="Ex.: gênero fluido, agênero" /></div>
+          <div class="linha-toggle">
+            <img class="icone" src="assets/images/olho.svg" alt="" />
+            <p class="texto">Mostrar gênero no meu perfil</p>
+            <span class="toggle ligado"><span class="bolinha"></span></span>
+          </div>
+        </div>
+
+        <div class="card pergunta">
+          <h3 class="titulo">Qual é a sua orientação sexual? <span class="opcional">Opcional</span></h3>
+          <p class="pequeno cinza">Compartilhe como você se identifica para afinidades mais autênticas.</p>
+          <span class="campo-rotulo">Sua Orientação</span>
+          <div class="campo"><input class="entrada" type="text" placeholder="Ex.: Heterossexual, Lésbica, Bissexual, Pansexual" /></div>
+          <div class="linha-toggle">
+            <img class="icone" src="assets/images/olho.svg" alt="" />
+            <p class="texto">Mostrar orientação no meu perfil</p>
+            <span class="toggle ligado"><span class="bolinha"></span></span>
+          </div>
+        </div>
+
+        <div class="card pergunta">
+          <h3 class="titulo">Quais são seus pronomes? <span class="opcional">Opcional</span></h3>
+          <p class="pequeno cinza">Como você prefere ser tratado(a/e).</p>
+          <span class="campo-rotulo">Personalize seus pronomes</span>
+          <div class="campo"><input class="entrada" type="text" placeholder="Ex.: ela/dela, ele/dele" /></div>
+          <div class="linha-toggle">
+            <img class="icone" src="assets/images/olho.svg" alt="" />
+            <p class="texto">Mostrar pronomes no meu perfil</p>
+            <span class="toggle ligado"><span class="bolinha"></span></span>
+          </div>
+        </div>
+
+        <div class="card pergunta">
+          <h3 class="titulo"><img class="icone" src="assets/images/maleta.svg" alt="" /> Vínculo Institucional</h3>
+          <p class="pequeno cinza">Para garantir uma comunidade segura e autêntica de alunos, ex-alunos e colaboradores.</p>
+          <span class="campo-rotulo">E-mail Institucional SENAI <span class="obrigatorio flutua-direita">Obrigatório</span></span>
+          <div class="campo"><img src="assets/images/email.svg" alt="" /><input class="entrada" id="cadastro-email" type="email" value="jason@senaisp.edu.br" /></div>
+          <span class="campo-rotulo">Sua Unidade / Campus SENAI <span class="obrigatorio flutua-direita">Obrigatório</span></span>
+          <div class="campo"><img src="assets/images/local.svg" alt="" /><input class="entrada" id="cadastro-unidade" type="text" value="SENAI Paulo Ernesto Tolle" /></div>
+        </div>
+
+        <div class="card pergunta">
+          <h3 class="titulo">Quem você deseja conhecer?</h3>
+          <p class="pequeno cinza">Personalize a sintonia dos seus encontros.</p>
+          <div class="opcoes">
+            <div class="opcao ativa"><img src="assets/images/mulher.svg" alt="" /><span>Mulheres</span></div>
+            <div class="opcao"><img src="assets/images/homem.svg" alt="" /><span>Homens</span></div>
+            <div class="opcao"><img src="assets/images/nao-binario.svg" alt="" /><span>Não-binário</span></div>
+            <div class="opcao"><img src="assets/images/outro.svg" alt="" /><span>Outros</span></div>
+            <div class="opcao"><img src="assets/images/todos.svg" alt="" /><span>Todos</span></div>
+          </div>
+        </div>
+
+        <div class="card pergunta">
+          <h3 class="titulo">Seus Encantos &amp; Interesses</h3>
+          <p class="pequeno cinza">Escolha assuntos para conversas apaixonantes.</p>
+          <span class="campo-rotulo">Adicionar outro interesse</span>
+          <div class="campo"><img src="assets/images/edit.svg" alt="" /><input class="entrada" id="input-novo-hobby" type="text" placeholder="Ex.: Literatura, Jogos, Esportes" /></div>
+          <div class="chips" id="lista-hobbies-cadastro">
+            <span class="chip chip-rosa remover-chip">Pesca ✕</span>
+            <span class="chip chip-rosa remover-chip">Mecatrônica ✕</span>
+          </div>
+        </div>
+
+        <div class="card pergunta">
+          <h3 class="titulo">Suas Melhores Lembranças</h3>
+          <p class="pequeno cinza">Mostre seu sorriso autêntico e seus momentos favoritos.</p>
+          <div class="slot-foto" id="slot-foto-cadastro">
+            <div class="mais"><img src="assets/images/mais.svg" alt="" /></div>
+            <span>Adicionar foto</span>
+            <span class="cinza">Espaço 3</span>
+          </div>
+          <input id="input-foto-cadastro" type="file" accept="image/*" hidden />
+        </div>
+
+        <a class="botao-principal" id="btn-salvar-cadastro" href="#">
+          <span>Continuar</span>
+          <img src="assets/images/seta_voltar.svg" alt="" style="transform: rotate(180deg); filter: brightness(0) invert(1);" />
+        </a>
+
+        <p class="rodape-texto">
+          Ao prosseguir, você concorda com nossos <a class="link-vermelho" href="#">Termos de Uso</a> e confirma que leu nossa <a class="link-vermelho" href="#">Política de Privacidade</a>.
+        </p>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>
