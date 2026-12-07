@@ -28,14 +28,14 @@ main {
 
 .toggle, .opcao, .slot-foto, .remover-chip { cursor: pointer; }
 
-/* Cabeçalho */
+
 .topo { display: flex; align-items: center; gap: 12px; }
 .topo-logo { justify-content: space-between; }
 .logo { width: 64px; }
 .icone { width: 20px; height: 20px; flex-shrink: 0; }
 .flutua-direita { float: right; }
 
-/* Cards e Títulos */
+
 .card {
   display: flex;
   flex-direction: column;
@@ -55,7 +55,7 @@ main {
   font-weight: 600;
 }
 
-/* Campos de Formulário */
+
 .campo {
   display: flex;
   align-items: center;
@@ -100,7 +100,7 @@ main {
   font-weight: 700;
 }
 
-/* Opções e Toggles */
+
 .opcoes {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -155,7 +155,7 @@ main {
 .toggle.ligado { background-color: var(--color-vermelhinho-400); }
 .toggle.ligado .bolinha { left: 25px; }
 
-/* Chips de Interesses */
+
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
   display: inline-flex;
@@ -171,7 +171,7 @@ main {
   color: var(--color-sangue-600);
 }
 
-/* Upload de Foto */
+
 .slot-foto {
   display: flex;
   flex-direction: column;
@@ -195,7 +195,7 @@ main {
 }
 .slot-foto .mais img { width: 24px; height: 24px; }
 
-/* Botão e Rodapé */
+
 .botao-principal {
   display: flex;
   align-items: center;
